@@ -1,5 +1,11 @@
 {
 	"name": "@meta-computer/worker-like",
 	"version": "0.1.0",
-	"type": "module"
+	"type": "module",
+	"exports": {
+		".": {
+			"types": "./dist/lib.d.ts",
+			"import": "./dist/lib.js"
+		}
+	}
 }

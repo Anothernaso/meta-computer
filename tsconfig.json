@@ -2,13 +2,19 @@
 	"files": [],
 	"references": [
 		{
-			"path": "./packages/core"
-		},
-		{
 			"path": "./packages/worker-like"
 		},
 		{
-			"path": "./apps/main"
+			"path": "./packages/node-worker"
+		},
+		{
+			"path": "./packages/web-worker"
+		},
+		{
+			"path": "./packages/core"
+		},
+		{
+			"path": "./apps/node"
 		}
 	]
 }

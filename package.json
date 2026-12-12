@@ -7,7 +7,7 @@
 		"apps/*"
 	],
 	"scripts": {
-		"start": "npm run build && npm --workspace=@meta-computer/main run start",
+		"start": "npm run build && npm --workspace=@meta-computer/node run start",
 		"build": "tsc -b"
 	},
 	"keywords": [],
