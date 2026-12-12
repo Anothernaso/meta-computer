@@ -8,10 +8,6 @@ export class MetaHardware {
 
 	private readonly bootManager: MetaBootManager
 
-	getMemory(): MetaMemory {
-		return this.memory;
-	}
-
 	getBootManager(): MetaBootManager {
 		return this.bootManager;
 	}

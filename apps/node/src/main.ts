@@ -4,6 +4,8 @@ import { NodeWorkerFactory } from '@meta-computer/node-worker';
 
 
 const hardware = new MetaHardware(new NodeWorkerFactory());
-const kernelFactory = new DefaultMetaKernelFactory().build(hardware.getMemory())
+const kernelFactory = new DefaultMetaKernelFactory()
+
+hardware.getBootManager().boot(kernelFactory)
 
 console.log('MetaHardware instance created:', hardware);
