@@ -8,13 +8,17 @@
 	],
 	"scripts": {
 		"start": "npm run build && npm --workspace=@meta-computer/node run start",
-		"build": "tsc -b"
+		"build": "tsc -b && npm --workspace=@meta-computer/node run bundle"
 	},
 	"keywords": [],
 	"author": "Anatnaso <antondev@kuthy.com>",
 	"license": "MIT",
 	"devDependencies": {
 		"@types/node": "^26.6.12",
-		"typescript": "^7.0.2"
+		"typescript": "^7.0.2",
+		"esbuild": "^0.28.2"
+	},
+	"allowScripts": {
+		"esbuild@0.28.2": true
 	}
 }

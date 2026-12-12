@@ -2,12 +2,15 @@
 	"extends": "../../tsconfig.base.json",
 	"compilerOptions": {
 		"rootDir": "./src",
-		"outDir": "./dist",
-		"tsBuildInfoFile": "./dist/tsconfig.tsbuildinfo"
+		"outDir": "./build",
+		"tsBuildInfoFile": "./build/tsconfig.tsbuildinfo"
 	},
 	"references": [
 		{
 			"path": "../../packages/core"
+		},
+		{
+			"path": "../../packages/node-worker"
 		}
 	],
 	"include": [
@@ -15,6 +18,7 @@
 	],
 	"exclude": [
 		"node_modules",
+		"build",
 		"dist"
 	]
 }

@@ -1,4 +1,4 @@
-import type { IWorkerLike } from "@meta-computer/worker-like";
+import { IWorkerLike, WorkerFactory } from "@meta-computer/worker-like";
 
 export class WebWorker<TInput, TOutput>
 	implements IWorkerLike<TInput, TOutput> {
@@ -41,5 +41,14 @@ export class WebWorker<TInput, TOutput>
 
 	async terminate(): Promise<void> {
 		this.worker.terminate();
+	}
+}
+
+export class WebWorkerFactory extends WorkerFactory {
+	build<TInput, TOutput>(
+		scriptUrl: string
+	): IWorkerLike<TInput, TOutput> {
+		const worker = new Worker(scriptUrl, { type: "module" });
+		return new WebWorker<TInput, TOutput>(worker);
 	}
 }

@@ -1,4 +1,4 @@
-import type { IWorkerLike } from "@meta-computer/worker-like";
+import { IWorkerLike, WorkerFactory } from "@meta-computer/worker-like";
 import { Worker } from "node:worker_threads";
 
 export class NodeWorker<TInput, TOutput>
@@ -42,5 +42,14 @@ export class NodeWorker<TInput, TOutput>
 
 	async terminate(): Promise<void> {
 		await this.worker.terminate();
+	}
+}
+
+export class NodeWorkerFactory extends WorkerFactory {
+	build<TInput, TOutput>(
+		scriptUrl: string
+	): IWorkerLike<TInput, TOutput> {
+		const worker = new Worker(scriptUrl);
+		return new NodeWorker<TInput, TOutput>(worker);
 	}
 }
