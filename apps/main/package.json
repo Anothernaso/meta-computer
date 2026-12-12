@@ -1,0 +1,12 @@
+{
+	"name": "@meta-computer/main",
+	"version": "0.1.0",
+	"type": "module",
+	"main": "dist/main.js",
+	"scripts": {
+		"start": "node dist/main.js"
+	},
+	"dependencies": {
+		"@meta-computer/core": "^0.1.0"
+	}
+}

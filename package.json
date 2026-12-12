@@ -1,0 +1,20 @@
+{
+	"name": "meta-computer",
+	"private": true,
+	"description": "Its the computer in the computer computer.",
+	"workspaces": [
+		"packages/*",
+		"apps/*"
+	],
+	"scripts": {
+		"start": "npm run build && npm --workspace=@meta-computer/main run start",
+		"build": "tsc -b"
+	},
+	"keywords": [],
+	"author": "Anatnaso <antondev@kuthy.com>",
+	"license": "MIT",
+	"devDependencies": {
+		"@types/node": "^26.6.12",
+		"typescript": "^7.0.2"
+	}
+}

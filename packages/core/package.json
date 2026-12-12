@@ -1,0 +1,8 @@
+{
+	"name": "@meta-computer/core",
+	"version": "0.1.0",
+	"type": "module",
+	"dependencies": {
+		"@meta-computer/worker-like": "^0.1"
+	}
+}
