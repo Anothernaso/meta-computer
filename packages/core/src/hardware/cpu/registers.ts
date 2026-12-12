@@ -31,65 +31,73 @@ const IO128ASize = 16;
 const IO128BOffset = IO128AOffset + IO128ASize;
 const IO128BSize = 16;
 
-export type CPURegisterData = {
+const LastByteOffset = IO128BOffset + IO128BSize;
+const LastByteSize = 0;
+
+export type MetaCPURegisterData = {
 	offset: number;
 	size: number;
 }
 
-export const CPURegisters = {
+export const MetaCPURegisters = {
 	Operation: {
 		offset: OperationOffset,
 		size: OperationSize
-	} as CPURegisterData,
+	} as MetaCPURegisterData,
 
 	IO8A: {
 		offset: IO8AOffset,
 		size: IO8ASize
-	} as CPURegisterData,
+	} as MetaCPURegisterData,
 
 	IO8B: {
 		offset: IO8BOffset,
 		size: IO8BSize
-	} as CPURegisterData,
+	} as MetaCPURegisterData,
 
 	IO16A: {
 		offset: IO16AOffset,
 		size: IO16ASize
-	} as CPURegisterData,
+	} as MetaCPURegisterData,
 
 	IO16B: {
 		offset: IO16BOffset,
 		size: IO16BSize
-	} as CPURegisterData,
+	} as MetaCPURegisterData,
 
 	IO32A: {
 		offset: IO32AOffset,
 		size: IO32ASize
-	} as CPURegisterData,
+	} as MetaCPURegisterData,
 
 	IO32B: {
 		offset: IO32BOffset,
 		size: IO32BSize
-	} as CPURegisterData,
+	} as MetaCPURegisterData,
 
 	IO64A: {
 		offset: IO64AOffset,
 		size: IO64ASize
-	} as CPURegisterData,
+	} as MetaCPURegisterData,
 
 	IO64B: {
 		offset: IO64BOffset,
 		size: IO64BSize
-	} as CPURegisterData,
+	} as MetaCPURegisterData,
 
 	IO128A: {
 		offset: IO128AOffset,
 		size: IO128ASize
-	} as CPURegisterData,
+	} as MetaCPURegisterData,
 
 	IO128B: {
 		offset: IO128BOffset,
 		size: IO128BSize
-	} as CPURegisterData,
+	} as MetaCPURegisterData,
+
+	LastByte: {
+		offset: LastByteOffset,
+		size: LastByteSize
+	} as MetaCPURegisterData
 
 } as const;

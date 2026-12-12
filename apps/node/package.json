@@ -9,6 +9,7 @@
 	},
 	"dependencies": {
 		"@meta-computer/core": "^0.1.0",
+		"@meta-computer/default-kernel": "^0.1.0",
 		"@meta-computer/node-worker": "^0.1.0"
 	}
 }

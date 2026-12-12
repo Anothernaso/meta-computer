@@ -1,0 +1,15 @@
+{
+	"name": "@meta-computer/default-kernel",
+	"version": "0.1.0",
+	"type": "module",
+	"exports": {
+		".": {
+			"types": "./dist/lib.d.ts",
+			"import": "./dist/lib.js"
+		}
+	},
+	"dependencies": {
+		"@meta-computer/worker-like": "^0.1.0",
+		"@meta-computer/core": "^0.1.0"
+	}
+}
