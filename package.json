@@ -1,7 +1,7 @@
 {
 	"name": "meta-computer",
 	"private": true,
-	"description": "Its the computer in the computer computer.",
+	"description": "It's the computer in the computer computer.",
 	"workspaces": [
 		"packages/*",
 		"apps/*"
