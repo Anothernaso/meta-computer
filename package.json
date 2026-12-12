@@ -8,7 +8,7 @@
 	],
 	"scripts": {
 		"start": "npm run build && npm --workspace=@meta-computer/node run start",
-		"build": "tsc -b && npm --workspace=@meta-computer/node run bundle"
+		"build": "npm install && tsc -b && npm --workspace=@meta-computer/node run bundle"
 	},
 	"keywords": [],
 	"author": "Anatnaso <antondev@kuthy.com>",
