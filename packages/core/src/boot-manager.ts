@@ -2,7 +2,7 @@ import { IMetaKernel, MetaKernelFactory } from "./kernel.ts";
 import { MetaMemory } from "./hardware/mod.ts";
 
 export class MetaBootManager {
-	private memory: MetaMemory;
+	private readonly memory: MetaMemory;
 
 	private kernel: IMetaKernel | null;
 

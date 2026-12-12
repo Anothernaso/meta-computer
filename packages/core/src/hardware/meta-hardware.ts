@@ -8,11 +8,18 @@ export class MetaHardware {
 
 	private readonly bootManager: MetaBootManager
 
+	getMemory(): MetaMemory {
+		return this.memory;
+	}
+
+	getBootManager(): MetaBootManager {
+		return this.bootManager;
+	}
+
 	constructor(
 		workerFactory: WorkerFactory,
 		memorySize: number = 1024,
 		cpuCores: number = 2,
-		// TODO: Take MetaKernelFactory as argument
 	) {
 		this.workerFactory = workerFactory;
 		this.memory = new MetaMemory(memorySize);
