@@ -17,6 +17,6 @@ export class MetaHardware {
 		this.workerFactory = workerFactory;
 		this.memory = new MetaMemory(memorySize);
 
-		this.bootManager = new MetaBootManager(); // TODO: Pass MetaKernelFactory to constructor
+		this.bootManager = new MetaBootManager(this.memory);
 	}
 }
