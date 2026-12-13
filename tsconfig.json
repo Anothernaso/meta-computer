@@ -11,6 +11,9 @@
 			"path": "./packages/web-worker"
 		},
 		{
+			"path": "./packages/cpu"
+		},
+		{
 			"path": "./packages/core"
 		},
 		{

@@ -1,0 +1,14 @@
+{
+	"name": "@meta-computer/cpu",
+	"version": "0.1.0",
+	"type": "module",
+	"exports": {
+		".": {
+			"types": "./dist/lib.d.ts",
+			"import": "./dist/lib.js"
+		}
+	},
+	"dependencies": {
+		"@meta-computer/worker-like": "^0.1.0"
+	}
+}
